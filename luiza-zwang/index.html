@@ -183,6 +183,27 @@ header.sombra{box-shadow:0 6px 24px rgba(44,30,22,.08)}
 .ticker.inv{background:var(--marfim);color:var(--marrom);border-block:1px solid var(--ouro2)}
 .ticker.inv div{animation-direction:reverse}
 @media(prefers-reduced-motion:reduce){.rv,.rv-img,.hero .txt>*,.hero .foto,.hero .txt:before,.hero .orn i{opacity:1!important;transform:none!important;clip-path:none!important;animation:none!important;transition:none!important}.destaque .bg{transform:none!important}}
+
+/* ajustes mobile */
+@media(max-width:600px){
+ .band{padding:56px 18px}
+ .head{margin-bottom:28px}
+ .grid3{grid-template-columns:1fr 1fr;gap:10px}
+ .card{padding:18px 14px}.card .v{font-size:34px}.card .l{font-size:12px;letter-spacing:.08em}.card small{font-size:13px}
+ .dest{padding:20px}
+ .mini{grid-template-columns:1fr 1fr;gap:10px}
+ .mini .box{padding:18px 14px}.mini .box .v{font-size:28px}.mini .box p{font-size:13px}
+ .pil,.ndc{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-18px;padding:0 18px 12px;scrollbar-width:none}
+ .pil::-webkit-scrollbar,.ndc::-webkit-scrollbar{display:none}
+ .pc{flex:0 0 78%;scroll-snap-align:center}
+ .ndc img{flex:0 0 78%;scroll-snap-align:center;aspect-ratio:4/5}
+ .marca{grid-template-columns:1fr 1fr;gap:10px}.marca .box{padding:18px 14px}.marca .box h3{font-size:22px}.marca .box p{font-size:13px}
+ .prints{gap:10px}
+ .circ{max-width:200px}
+ .gal button{width:72vw}
+ .dica{display:block}
+}
+.dica{display:none;font-size:13px;color:var(--suave);margin-top:6px}
 /* lightbox */
 dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px);margin:auto}
 dialog::backdrop{background:rgba(28,18,12,.88)}
@@ -222,7 +243,7 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
     <div class="s" style="margin-top:28px">Luiza</div>
     <h1>Peres Zwang</h1>
     <div class="orn"><i></i><b></b><i></i></div>
-    <div class="temas">Beauty · Cachos · Transição capilar · Moda real</div>
+    <div class="temas">Beauty · Cachos · Transição&nbsp;capilar · Moda&nbsp;real</div>
     <div class="ctas"><a class="btn btn-o" href="#sobre">Conheça a Luh</a><a class="btn btn-l" href="#contato">Proponha uma parceria</a></div>
     <div class="at">@luhzwang</div>
   </div>
@@ -307,6 +328,7 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
     <div><div class="kick">O que eu produzo</div><h2>Pilares de <em>conteúdo</em></h2></div>
     <p>Beleza é o centro do meu trabalho. Os demais pilares criam a identificação que transforma seguidoras em uma comunidade&nbsp;fiel.</p>
   </div>
+  <p class="dica">Deslize para ver os 5 pilares →</p>
   <div class="pil">
     <div class="pc foco"><div class="n">01<span class="tg">Foco</span></div><h3>Beauty e cabelos</h3><p>Cuidados reais para crespos e cacheados, com resenhas&nbsp;sinceras.</p><ul><li>Cronograma capilar</li><li>Finalização e day after</li><li>Testes e resenhas</li><li>Antes e depois</li><li>Rotina de lavagem</li></ul></div>
     <div class="pc foco"><div class="n">02<span class="tg">Foco</span></div><h3>Transição capilar</h3><p>A jornada de quem deixa a química e assume o cabelo&nbsp;natural.</p><ul><li>Fases da transição</li><li>Cortes e big chop</li><li>Produtos para cada fase</li><li>Medos e conquistas</li><li>Cuidados no dia a dia</li></ul></div>
@@ -324,6 +346,7 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
   <div class="gal" id="gal"></div>
 
   <div class="parc"><div><div class="kick">Marca que já confiou no meu trabalho</div><b>Natural dos Cachos</b></div><a class="btn btn-l" href="#contato">Quero ser a próxima</a></div>
+  <p class="dica" style="margin-top:18px">Deslize para ver a campanha →</p>
   <div class="ndc">
     <img class="zoom" src="img/ndc-1.jpg" alt="Campanha Natural dos Cachos, foto 1" loading="lazy">
     <img class="zoom" src="img/ndc-2.jpg" alt="Campanha Natural dos Cachos, foto 2" loading="lazy">
