@@ -56,7 +56,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(247,241,232,.92);backdro
 .temas{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--marrom)}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
 .hero .at{margin-top:28px;font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--marrom)}
-.hero .foto{background:url(img/branco-listrado-1.jpg) center 22%/cover;min-height:420px}
+.hero .foto{background:url(img/capa.jpg) center 30%/cover;min-height:420px}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.hero .foto{order:-1;min-height:62svh}}
 
 /* faixa */
@@ -139,6 +139,15 @@ header{position:sticky;top:0;z-index:20;background:rgba(247,241,232,.92);backdro
 .parc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--ouro2);border-bottom:1px solid var(--ouro2);padding:22px 0;margin-top:44px}
 .parc b{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;color:var(--cafe)}
 
+/* prints e campanha */
+.prints{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px}
+.prints figure{background:#fff;border-radius:12px;padding:6px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.prints img{width:100%;aspect-ratio:9/16;object-fit:cover;object-position:top;border-radius:8px;cursor:zoom-in}
+.prints figcaption{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro);text-align:center;padding:10px 0 4px;font-weight:500}
+.ndc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.ndc img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:6px;cursor:zoom-in}
+@media(max-width:860px){.prints{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ndc{grid-template-columns:1fr}}
 /* lightbox */
 dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px);margin:auto}
 dialog::backdrop{background:rgba(28,18,12,.88)}
@@ -181,7 +190,7 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
     <div class="ctas"><a class="btn btn-o" href="#sobre">Conheça a Luh</a><a class="btn btn-l" href="#contato">Proponha uma parceria</a></div>
     <div class="at">@luhzwang</div>
   </div>
-  <div class="foto" role="img" aria-label="Luiza com conjunto branco listrado"></div>
+  <div class="foto" role="img" aria-label="Retrato de Luiza Peres Zwang"></div>
 </section>
 
 <div class="ticker" aria-hidden="true"><div>
@@ -190,7 +199,7 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
 </div></div>
 
 <section class="band" id="sobre"><div class="wrap sobre">
-  <figure><img src="img/laranja-tomara.jpg" alt="Retrato de Luiza com look terracota" loading="lazy"></figure>
+  <figure><img src="img/olhar.jpg" alt="Retrato de Luiza em close" loading="lazy"></figure>
   <div>
     <div class="kick">Prazer, sou a Luh</div>
     <h2>Sobre <em>mim</em></h2>
@@ -217,6 +226,12 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
   </div>
   <div class="dest"><b>1,9 mi</b><p>visualizações em um único Reels. Outros conteúdos recentes somaram 424 mil e 347 mil, com forte alcance entre não&nbsp;seguidores.</p></div>
   <p class="fonte">Fonte: painel profissional do Instagram, de 24 de outubro a 22 de novembro de 2026.</p>
+  <div class="prints">
+    <figure><img class="zoom" src="img/print-desempenho.jpg" alt="Print do painel: desempenho" loading="lazy"><figcaption>Desempenho</figcaption></figure>
+    <figure><img class="zoom" src="img/print-publico.jpg" alt="Print do painel: público" loading="lazy"><figcaption>Público</figcaption></figure>
+    <figure><img class="zoom" src="img/print-perfil.jpg" alt="Print do perfil @luhzwang" loading="lazy"><figcaption>Perfil</figcaption></figure>
+    <figure><img class="zoom" src="img/print-conteudos.jpg" alt="Print dos conteúdos em alta" loading="lazy"><figcaption>Conteúdos em alta</figcaption></figure>
+  </div>
 </div></section>
 
 <section class="band" id="publico"><div class="wrap">
@@ -267,6 +282,11 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
   <div class="gal" id="gal"></div>
 
   <div class="parc"><div><div class="kick">Marca que já confiou no meu trabalho</div><b>Natural dos Cachos</b></div><a class="btn btn-l" href="#contato">Quero ser a próxima</a></div>
+  <div class="ndc">
+    <img class="zoom" src="img/ndc-1.jpg" alt="Campanha Natural dos Cachos, foto 1" loading="lazy">
+    <img class="zoom" src="img/ndc-2.jpg" alt="Campanha Natural dos Cachos, foto 2" loading="lazy">
+    <img class="zoom" src="img/ndc-3.jpg" alt="Campanha Natural dos Cachos, foto 3" loading="lazy">
+  </div>
 
   <div class="marca">
     <div class="box"><h3>Reels</h3><p>Resenhas, antes e depois, provador e finalização, com alto&nbsp;alcance.</p></div>
@@ -310,6 +330,7 @@ document.getElementById('next').onclick=()=>gal.scrollBy({left:passo(),behavior:
 gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')gal.scrollBy({left:passo()});if(e.key==='ArrowLeft')gal.scrollBy({left:-passo()});});
 const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
 gal.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=fotos[+b.dataset.i];lbimg.src=`img/${f[0]}.jpg`;lbimg.alt=f[1];try{lb.showModal()}catch(_){lb.setAttribute('open','')}});
+document.querySelectorAll('.zoom').forEach(im=>im.addEventListener('click',()=>{lbimg.src=im.src;lbimg.alt=im.alt;try{lb.showModal()}catch(_){lb.setAttribute('open','')}}));
 document.getElementById('fechar').onclick=()=>lb.close();
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 }
