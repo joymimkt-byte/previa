@@ -148,6 +148,40 @@ header{position:sticky;top:0;z-index:20;background:rgba(247,241,232,.92);backdro
 .ndc img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:6px;cursor:zoom-in}
 @media(max-width:860px){.prints{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.ndc{grid-template-columns:1fr}}
+
+/* animações */
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--ouro),var(--ouro2));z-index:30}
+header{transition:transform .4s ease,box-shadow .3s}
+header.esc{transform:translateY(-100%)}
+header.sombra{box-shadow:0 6px 24px rgba(44,30,22,.08)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.rv-img{clip-path:inset(12% 12% 12% 12% round 6px);opacity:0;transition:clip-path 1.3s cubic-bezier(.7,0,.2,1),opacity .6s;transition-delay:var(--d,0s)}
+.rv-img.in{clip-path:inset(0 0 0 0 round 6px);opacity:1}
+.hero .txt>*{opacity:0;transform:translateY(26px);animation:sobe 1s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .kick{animation-delay:.15s}.hero .s{animation-delay:.35s}.hero h1{animation-delay:.55s}.hero .orn{animation-delay:.75s}.hero .temas{animation-delay:.9s}.hero .ctas{animation-delay:1.05s}.hero .at{animation-delay:1.2s}
+.hero .orn i{animation:linha 1.2s .9s cubic-bezier(.7,0,.2,1) both}
+.hero .foto{animation:foto 1.8s cubic-bezier(.2,.7,.2,1) both;background-size:cover}
+.hero .txt:before{animation:moldura 1.6s .2s cubic-bezier(.7,0,.2,1) both}
+@keyframes sobe{to{opacity:1;transform:none}}
+@keyframes linha{from{width:0}}
+@keyframes foto{from{clip-path:inset(0 0 0 100%);filter:saturate(.4)}to{clip-path:inset(0);filter:none}}
+@keyframes moldura{from{opacity:0;inset:60px}}
+.bar .t i{transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.card,.box,.pc,.cl a{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .45s,opacity .9s cubic-bezier(.2,.7,.2,1)}
+.card:hover,.box:hover,.pc:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(44,30,22,.14);border-color:var(--ouro2)}
+.prints figure{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.prints figure:hover{transform:translateY(-8px) rotate(-1deg)}
+.destaque{position:relative;overflow:hidden;color:var(--marfim);text-align:center;padding:clamp(90px,14vw,180px) max(5vw,18px)}
+.destaque .bg{position:absolute;inset:-18% 0;background:url(img/branco-listrado-2.jpg) center 30%/cover;will-change:transform}
+.destaque:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(44,30,22,.82),rgba(44,30,22,.62) 50%,rgba(44,30,22,.86))}
+.destaque>div{position:relative;z-index:2}.destaque:after{z-index:1}.destaque .bg{position:absolute;z-index:0}
+.destaque .big{font-family:"Cormorant Garamond",serif;font-size:clamp(84px,15vw,190px);line-height:.9;color:var(--ouro2);font-weight:500}
+.destaque p{margin:18px auto 0;font-size:clamp(18px,2vw,22px);color:#EDE3D5;max-width:40ch}
+.destaque .script{font-size:clamp(40px,5vw,64px);color:var(--ouro2);display:block;line-height:1}
+.ticker.inv{background:var(--marfim);color:var(--marrom);border-block:1px solid var(--ouro2)}
+.ticker.inv div{animation-direction:reverse}
+@media(prefers-reduced-motion:reduce){.rv,.rv-img,.hero .txt>*,.hero .foto,.hero .txt:before,.hero .orn i{opacity:1!important;transform:none!important;clip-path:none!important;animation:none!important;transition:none!important}.destaque .bg{transform:none!important}}
 /* lightbox */
 dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px);margin:auto}
 dialog::backdrop{background:rgba(28,18,12,.88)}
@@ -172,7 +206,8 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
 </head>
 <body>
 
-<header><nav class="nav" aria-label="Seções">
+<div class="prog" id="prog"></div>
+<header id="topo"><nav class="nav" aria-label="Seções">
   <a class="mono" href="#inicio" aria-label="Início">Luh</a>
   <ul class="links">
     <li><a href="#sobre">Sobre</a></li><li><a href="#numeros">Números</a></li><li><a href="#publico">Público</a></li><li><a href="#conteudo">Conteúdo</a></li><li><a href="#trabalhos">Trabalhos</a></li><li><a href="#contato">Contato</a></li>
@@ -232,6 +267,12 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
     <figure><img class="zoom" src="img/print-perfil.jpg" alt="Print do perfil @luhzwang" loading="lazy"><figcaption>Perfil</figcaption></figure>
     <figure><img class="zoom" src="img/print-conteudos.jpg" alt="Print dos conteúdos em alta" loading="lazy"><figcaption>Conteúdos em alta</figcaption></figure>
   </div>
+</div></section>
+
+<section class="destaque" aria-label="Destaque de crescimento"><div class="bg" id="pbg"></div><div>
+  <span class="script rv">em apenas 30 dias</span>
+  <div class="big rv" style="--d:.15s"><span class="cnt" data-pre="+" data-suf="%">141,9</span></div>
+  <p class="rv" style="--d:.3s">de crescimento nas contas alcançadas. Conteúdo que sai da bolha e chega a quem ainda não conhece a&nbsp;Luh.</p>
 </div></section>
 
 <section class="band" id="publico"><div class="wrap">
@@ -296,6 +337,11 @@ footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding
   </div>
 </div></section>
 
+<div class="ticker inv" aria-hidden="true"><div>
+  <span>Parcerias com verdade</span><b>✦</b><span>Conteúdo que converte</span><b>✦</b><span>Comunidade fiel</span><b>✦</b><span>Beleza com propósito</span><b>✦</b><span>Parcerias com verdade</span><b>✦</b><span>Conteúdo que converte</span><b>✦</b><span>Comunidade fiel</span><b>✦</b><span>Beleza com propósito</span><b>✦</b>
+  <span>Parcerias com verdade</span><b>✦</b><span>Conteúdo que converte</span><b>✦</b><span>Comunidade fiel</span><b>✦</b><span>Beleza com propósito</span><b>✦</b><span>Parcerias com verdade</span><b>✦</b><span>Conteúdo que converte</span><b>✦</b><span>Comunidade fiel</span><b>✦</b><span>Beleza com propósito</span><b>✦</b>
+</div></div>
+
 <section class="band dark" id="contato"><div class="wrap cont">
   <div class="circ" aria-hidden="true"><span>Luh</span></div>
   <div>
@@ -331,6 +377,22 @@ gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')gal.scrollBy({left:pa
 const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
 gal.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=fotos[+b.dataset.i];lbimg.src=`img/${f[0]}.jpg`;lbimg.alt=f[1];try{lb.showModal()}catch(_){lb.setAttribute('open','')}});
 document.querySelectorAll('.zoom').forEach(im=>im.addEventListener('click',()=>{lbimg.src=im.src;lbimg.alt=im.alt;try{lb.showModal()}catch(_){lb.setAttribute('open','')}}));
+
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmt=(n,d)=>n.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const conta=el=>{const raw=el.dataset.raw||el.textContent.trim();el.dataset.raw=raw;const m=raw.match(/^([+]?)([\d.]*\d(?:,\d+)?)(.*)$/);if(!m||rm)return;const d=(m[2].split(',')[1]||'').length,alvo=parseFloat(m[2].replace(/\./g,'').replace(',','.'));const pre=el.dataset.pre||m[1],suf=el.dataset.suf||m[3];const t0=performance.now(),dur=1800;const passo=t=>{const p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,4);el.textContent=pre+fmt(alvo*e,d)+suf;if(p<1)requestAnimationFrame(passo)};requestAnimationFrame(passo)};
+const grupos=[['.head>*',0.12],['.sobre>div>*',0.08],['.card',0.08],['.dest',0],['.fonte',0],['.prints figure',0.1],['.pub .box',0.08],['.persona',0],['.pc',0.1],['.galnav',0],['.gal button',0.07],['.parc',0],['.marca .box',0.08],['.cl a',0.1],['.ass',0],['.circ',0]];
+grupos.forEach(([sel,st])=>{const els=document.querySelectorAll(sel);els.forEach((el,i)=>{el.classList.add('rv');el.style.setProperty('--d',(Math.min(i,6)*st).toFixed(2)+'s')})});
+document.querySelectorAll('.sobre figure img,.ndc img').forEach((el,i)=>{el.classList.add('rv-img');el.style.setProperty('--d',(i%3*0.15)+'s')});
+document.querySelectorAll('.bar .t i').forEach(i=>{i.dataset.w=i.style.width;i.style.width='0'});
+const cnts=document.querySelectorAll('.card .v,.dest b,.cnt,.pub .box .v');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');el.querySelectorAll('.bar .t i').forEach(i=>i.style.width=i.dataset.w);[el,...el.querySelectorAll('.card .v,.dest b,.cnt,.box .v')].forEach(c=>{if([...cnts].includes(c)&&!c.dataset.ok){c.dataset.ok=1;conta(c)}});io.unobserve(el)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv,.rv-img,.pub .box').forEach(el=>io.observe(el));
+if(rm)document.querySelectorAll('.bar .t i').forEach(i=>i.style.width=i.dataset.w);
+const topo=document.getElementById('topo'),prog=document.getElementById('prog'),pbg=document.getElementById('pbg'),hf=document.querySelector('.hero .foto');let ly=0,tick=false;
+const rolar=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${h>0?y/h:0})`;topo.classList.toggle('sombra',y>20);topo.classList.toggle('esc',y>ly&&y>500);ly=y;
+ if(!rm){const r=pbg.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){pbg.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*-0.18}px)`}if(y<innerHeight&&hf)hf.style.backgroundPosition=`center calc(30% + ${y*0.12}px)`}tick=false};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(rolar)}},{passive:true});rolar();
 document.getElementById('fechar').onclick=()=>lb.close();
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 }
