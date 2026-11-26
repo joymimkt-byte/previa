@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luiza Peres Zwang | Mídia Kit</title>
+<meta name="description" content="Mídia kit 2026 de Luiza Peres Zwang (@luhzwang): beauty, cachos, transição capilar e moda real.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: editorial, acolhedor, elegante, como revista de beleza
+   IDEA: um mídia kit que se comporta como edição impressa de revista
+   PICTURE: retrato grande na capa, galeria de moda em rolagem lateral
+   COLOUR and TYPE: café, marfim e dourado; Cormorant, Pinyon Script, Poppins
+   LAYOUT: capa dividida, faixa de temas, seções em bandas largas */
+:root{color-scheme:light;--cafe:#2C1E16;--cafe2:#3A2A20;--marrom:#5B3E2C;--marfim:#F7F1E8;--areia:#ECE2D3;--ouro:#B08D57;--ouro2:#D6BC8A;--txt:#3D2C22;--suave:#7A6656}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--marfim);color:var(--txt);font:300 16px/1.7 Poppins,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;color:var(--cafe);line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+h2 em,.script{font-family:"Pinyon Script",cursive;font-style:normal;font-weight:400;color:var(--ouro)}
+h2 em{font-size:1.15em}
+p{text-wrap:pretty;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro);font-weight:500}
+.rule{width:56px;height:1px;background:var(--ouro);margin:18px 0}
+.dark{background:var(--cafe);color:#E3D7C7}
+.dark h2,.dark h3{color:var(--marfim)}.dark h2 em{color:var(--ouro2)}.dark .kick{color:var(--ouro2)}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(247,241,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--areia)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,18px);max-width:1340px;margin:0 auto}
+.mono{font-family:"Pinyon Script",cursive;font-size:34px;color:var(--ouro);text-decoration:none;line-height:1}
+.links{display:flex;gap:26px;list-style:none;font-size:14px}
+.links a{text-decoration:none;color:var(--marrom);padding:12px 0;display:inline-block}
+.links a:hover{color:var(--ouro)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:40px;font-size:14px;font-weight:500;text-decoration:none;letter-spacing:.04em;transition:.25s}
+.btn-o{background:var(--cafe);color:var(--marfim)}.btn-o:hover{background:var(--marrom)}
+.btn-l{border:1px solid var(--ouro);color:var(--cafe)}.btn-l:hover{background:var(--ouro);color:#fff}
+.dark .btn-l{color:var(--marfim);border-color:var(--ouro2)}
+@media(max-width:860px){.links{display:none}}
+
+/* capa */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100svh - 64px)}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:64px max(5vw,18px);position:relative}
+.hero .txt:before{content:"";position:absolute;inset:28px;border:1px solid var(--ouro2);pointer-events:none}
+.hero .s{font-family:"Pinyon Script",cursive;font-size:clamp(76px,10vw,128px);color:var(--ouro);line-height:.8}
+.hero h1{font-size:clamp(34px,4.6vw,60px);letter-spacing:.14em;text-transform:uppercase;margin-top:14px}
+.orn{display:flex;align-items:center;gap:12px;margin:26px 0}.orn i{width:48px;height:1px;background:var(--ouro)}.orn b{width:7px;height:7px;transform:rotate(45deg);border:1px solid var(--ouro)}
+.temas{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--marrom)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.hero .at{margin-top:28px;font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--marrom)}
+.hero .foto{background:url(img/branco-listrado-1.jpg) center 22%/cover;min-height:420px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero .foto{order:-1;min-height:62svh}}
+
+/* faixa */
+.ticker{background:var(--cafe);color:var(--ouro2);overflow:hidden;white-space:nowrap;padding:16px 0;font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
+.ticker div{display:inline-block;animation:tk 38s linear infinite}
+.ticker span{margin:0 22px}.ticker b{font-style:normal;font-size:14px}
+@keyframes tk{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}}
+
+/* sobre */
+.sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,88px);align-items:center}
+.sobre figure{position:relative}
+.sobre figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
+.sobre figure:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--ouro2);z-index:-1}
+.quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(22px,2.4vw,28px);line-height:1.35;color:var(--marrom);margin:6px 0 22px;max-width:30ch}
+.sobre p+p{margin-top:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags span{font-size:13px;border:1px solid var(--ouro);color:var(--marrom);padding:7px 15px;border-radius:30px;background:#fff}
+@media(max-width:760px){.sobre{grid-template-columns:1fr}}
+
+/* numeros */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 48px;margin-bottom:44px}
+.head p{max-width:46ch}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--cafe2);border:1px solid rgba(214,188,138,.28);border-radius:8px;padding:26px 24px}
+.card .v{font-family:"Cormorant Garamond",serif;font-size:clamp(40px,4.4vw,56px);font-weight:500;color:var(--ouro2);line-height:1;white-space:nowrap}
+.card .l{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--marfim);margin-top:12px;font-weight:500}
+.card small{display:block;font-size:14px;color:#BCAB97;margin-top:4px}
+.dest{display:flex;flex-wrap:wrap;align-items:center;gap:14px 32px;margin-top:16px;border:1px solid var(--ouro2);border-radius:8px;padding:28px}
+.dest b{font-family:"Cormorant Garamond",serif;font-size:clamp(56px,7vw,88px);font-weight:500;color:var(--ouro2);line-height:1}
+.dest p{max-width:52ch;color:#E3D7C7}
+.fonte{font-size:13px;color:#9E8D7D;margin-top:18px}
+@media(max-width:760px){.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){.grid3{grid-template-columns:1fr}}
+
+/* publico */
+.pub{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:16px}
+.box{background:#fff;border:1px solid var(--areia);border-radius:8px;padding:26px 24px}
+.box .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro);font-weight:500}
+.box .v{font-family:"Cormorant Garamond",serif;font-size:40px;font-weight:500;color:var(--cafe);line-height:1.1;margin-top:6px}
+.box p{font-size:15px;margin-top:6px}
+.bar{margin-top:16px}.bar .r{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}.bar .r b{font-weight:500;color:var(--marrom)}
+.bar .t{height:8px;background:var(--areia);border-radius:8px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--marrom);border-radius:8px}
+.side{display:grid;gap:16px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.persona{grid-column:1/-1;background:var(--cafe);border-radius:8px;padding:26px 28px;color:#E3D7C7}
+.persona .k{color:var(--ouro2)}
+@media(max-width:860px){.pub{grid-template-columns:1fr}}
+@media(max-width:440px){.mini{grid-template-columns:1fr}}
+
+/* pilares */
+.pil{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.pc{background:#fff;border:1px solid var(--areia);border-radius:8px;padding:24px 20px;display:flex;flex-direction:column}
+.pc.foco{background:var(--cafe);border-color:var(--cafe);color:#E3D7C7}
+.pc .n{font-family:"Cormorant Garamond",serif;font-size:38px;color:var(--ouro);line-height:1;display:flex;justify-content:space-between;align-items:center}
+.pc .tg{font-family:Poppins,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:var(--ouro2);color:var(--cafe);padding:4px 10px;border-radius:20px}
+.pc h3{font-size:25px;font-weight:600;margin-top:14px}.pc.foco h3{color:var(--marfim)}
+.pc p{font-size:15px;margin-top:8px}
+.pc ul{list-style:none;margin-top:auto;padding-top:16px;border-top:1px solid var(--ouro2);font-size:14px}
+.pc li{padding:4px 0 4px 14px;position:relative}
+.pc li:before{content:"";position:absolute;left:0;top:13px;width:5px;height:5px;transform:rotate(45deg);background:var(--ouro)}
+.pc ul{margin-top:18px}
+@media(max-width:1080px){.pil{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.pil{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){.pil{grid-template-columns:1fr}}
+
+/* trabalhos */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--ouro2) transparent}
+.gal button{flex:none;width:clamp(230px,26vw,320px);scroll-snap-align:start;border:0;background:none;cursor:zoom-in;position:relative;padding:0}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;transition:transform .5s}
+.gal button:hover img{transform:scale(1.02)}
+.gal .num{position:absolute;left:12px;top:10px;font-family:"Cormorant Garamond",serif;font-size:20px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.galnav{display:flex;gap:10px}
+.galnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ouro);background:transparent;color:var(--cafe);font-size:20px;cursor:pointer}
+.galnav button:hover{background:var(--ouro);color:#fff}
+.marca{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:44px}
+.marca .box h3{font-size:26px;font-weight:600}
+@media(max-width:860px){.marca{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){.marca{grid-template-columns:1fr}}
+.parc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--ouro2);border-bottom:1px solid var(--ouro2);padding:22px 0;margin-top:44px}
+.parc b{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;color:var(--cafe)}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px);margin:auto}
+dialog::backdrop{background:rgba(28,18,12,.88)}
+dialog img{max-height:86svh;width:auto;margin:0 auto;border-radius:6px}
+.fechar{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid var(--ouro2);background:var(--cafe);color:var(--marfim);font-size:22px;cursor:pointer}
+
+/* contato */
+.cont{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,80px);align-items:center}
+.circ{aspect-ratio:1;border:1px solid var(--ouro2);border-radius:50%;display:grid;place-items:center;position:relative;max-width:420px;width:100%;margin:0 auto}
+.circ:before{content:"";position:absolute;inset:6%;border:1px solid rgba(214,188,138,.4);border-radius:50%}
+.circ span{font-family:"Pinyon Script",cursive;font-size:clamp(84px,11vw,140px);color:var(--ouro2)}
+.cl{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.cl a{display:block;text-decoration:none;background:var(--cafe2);border:1px solid rgba(214,188,138,.3);border-radius:8px;padding:20px 22px;transition:.25s}
+.cl a:hover{border-color:var(--ouro2)}
+.cl .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro2)}
+.cl .v{font-family:"Cormorant Garamond",serif;font-size:28px;color:var(--marfim);margin-top:4px;white-space:nowrap}
+.ass{font-family:"Pinyon Script",cursive;font-size:46px;color:var(--ouro2);margin-top:30px}
+footer{background:#21160F;color:#9E8D7D;font-size:13px;text-align:center;padding:22px 18px}
+@media(max-width:760px){.cont{grid-template-columns:1fr}.circ{max-width:260px}}
+@media(max-width:440px){.cl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header><nav class="nav" aria-label="Seções">
+  <a class="mono" href="#inicio" aria-label="Início">Luh</a>
+  <ul class="links">
+    <li><a href="#sobre">Sobre</a></li><li><a href="#numeros">Números</a></li><li><a href="#publico">Público</a></li><li><a href="#conteudo">Conteúdo</a></li><li><a href="#trabalhos">Trabalhos</a></li><li><a href="#contato">Contato</a></li>
+  </ul>
+  <a class="btn btn-o" href="https://wa.me/5521989606391" target="_blank" rel="noopener">Fale comigo</a>
+</nav></header>
+
+<section class="hero" id="inicio">
+  <div class="txt">
+    <div class="kick">Mídia Kit 2026</div>
+    <div class="s" style="margin-top:28px">Luiza</div>
+    <h1>Peres Zwang</h1>
+    <div class="orn"><i></i><b></b><i></i></div>
+    <div class="temas">Beauty · Cachos · Transição capilar · Moda real</div>
+    <div class="ctas"><a class="btn btn-o" href="#sobre">Conheça a Luh</a><a class="btn btn-l" href="#contato">Proponha uma parceria</a></div>
+    <div class="at">@luhzwang</div>
+  </div>
+  <div class="foto" role="img" aria-label="Luiza com conjunto branco listrado"></div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>Cabelos crespos e cacheados</span><b>✦</b><span>Transição capilar</span><b>✦</b><span>Autoestima</span><b>✦</b><span>Moda real</span><b>✦</b><span>Resenhas sinceras</span><b>✦</b><span>Rotina e família</span><b>✦</b><span>Reels e Stories</span><b>✦</b><span>UGC</span><b>✦</b>
+  <span>Cabelos crespos e cacheados</span><b>✦</b><span>Transição capilar</span><b>✦</b><span>Autoestima</span><b>✦</b><span>Moda real</span><b>✦</b><span>Resenhas sinceras</span><b>✦</b><span>Rotina e família</span><b>✦</b><span>Reels e Stories</span><b>✦</b><span>UGC</span><b>✦</b>
+</div></div>
+
+<section class="band" id="sobre"><div class="wrap sobre">
+  <figure><img src="img/laranja-tomara.jpg" alt="Retrato de Luiza com look terracota" loading="lazy"></figure>
+  <div>
+    <div class="kick">Prazer, sou a Luh</div>
+    <h2>Sobre <em>mim</em></h2>
+    <div class="rule"></div>
+    <p class="quote">“Marcas precisam de conexões reais. Quando o público se sente acolhido, ele confia e permanece fiel ao que a marca&nbsp;promete.”</p>
+    <p>Sou a Luiza, mas pode me chamar de Luh. Enfermeira docente, madrasta, esposa e criadora de conteúdo. Já dei aula em cursos técnicos e hoje estudo para concurso. No Instagram, compartilho uma vida real, sem filtro, com humor e&nbsp;verdade.</p>
+    <p>Meu conteúdo fala de beleza com propósito: cuidado com os cachos, transição capilar e autoestima, ao lado da rotina de quem equilibra casa, trabalho e família. É essa verdade que cria confiança e transforma seguidoras em&nbsp;comunidade.</p>
+    <div class="tags"><span>Cabelos crespos e cacheados</span><span>Transição capilar</span><span>Autoestima</span><span>Moda</span><span>Rotina</span><span>Casamento</span><span>Enfermagem</span></div>
+  </div>
+</div></section>
+
+<section class="band dark" id="numeros"><div class="wrap">
+  <div class="head">
+    <div><div class="kick">Últimos 30 dias</div><h2>Alcance <em>real</em></h2></div>
+    <p>Um perfil em crescimento acelerado, com conteúdo que ultrapassa a base de seguidores e chega a centenas de milhares de novas&nbsp;pessoas.</p>
+  </div>
+  <div class="grid3">
+    <div class="card"><div class="v">2,4 mi</div><div class="l">Visualizações</div><small>+106% no período</small></div>
+    <div class="card"><div class="v">705 mil</div><div class="l">Contas alcançadas</div><small>+141,9% no período</small></div>
+    <div class="card"><div class="v">919 mil</div><div class="l">Views em Stories</div><small>Público fiel e presente</small></div>
+    <div class="card"><div class="v">86 mil</div><div class="l">Interações</div><small>Reels, Stories e posts</small></div>
+    <div class="card"><div class="v">19 mil</div><div class="l">Visitas ao perfil</div><small>+1.148 novos seguidores</small></div>
+    <div class="card"><div class="v">14,4 mil</div><div class="l">Seguidores</div><small>+8,7% no período</small></div>
+  </div>
+  <div class="dest"><b>1,9 mi</b><p>visualizações em um único Reels. Outros conteúdos recentes somaram 424 mil e 347 mil, com forte alcance entre não&nbsp;seguidores.</p></div>
+  <p class="fonte">Fonte: painel profissional do Instagram, de 24 de outubro a 22 de novembro de 2026.</p>
+</div></section>
+
+<section class="band" id="publico"><div class="wrap">
+  <div class="head">
+    <div><div class="kick">Quem me acompanha</div><h2>Meu <em>público</em></h2></div>
+    <p>Mulheres adultas, no Brasil, na fase da vida em que cuidam da casa, da família e da própria&nbsp;imagem.</p>
+  </div>
+  <div class="pub">
+    <div class="box">
+      <div class="k">Faixa etária</div>
+      <div class="bar"><div class="r"><span>18 a 24 anos</span><b>12,7%</b></div><div class="t"><i style="width:28%"></i></div></div>
+      <div class="bar"><div class="r"><span>25 a 34 anos</span><b>44,8%</b></div><div class="t"><i style="width:100%"></i></div></div>
+      <div class="bar"><div class="r"><span>35 a 44 anos</span><b>25,6%</b></div><div class="t"><i style="width:57%"></i></div></div>
+      <div class="bar"><div class="r"><span>45 a 54 anos</span><b>10,6%</b></div><div class="t"><i style="width:24%"></i></div></div>
+      <div class="bar"><div class="r"><span>55 anos ou mais</span><b>5,3%</b></div><div class="t"><i style="width:12%"></i></div></div>
+    </div>
+    <div class="side">
+      <div class="mini">
+        <div class="box"><div class="k">Idade principal</div><div class="v">70,4%</div><p>entre 25 e 44 anos, fase de alto poder de&nbsp;compra.</p></div>
+        <div class="box"><div class="k">Localização</div><div class="v">94,4% Brasil</div><p>Presença também nos EUA e em&nbsp;Portugal.</p></div>
+        <div class="box"><div class="k">Gênero</div><div class="v">Maioria feminina</div></div>
+        <div class="box"><div class="k">Mais ativos</div><div class="v">Ter, qua e qui</div><p>Pico entre 18h e&nbsp;21h.</p></div>
+        <div class="persona"><div class="k" style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500">Perfil da seguidora</div><p style="margin-top:6px">Mulher de 25 a 44 anos, de cabelo crespo ou cacheado, que busca produtos que funcionem de verdade e se identifica com uma rotina real de casa, trabalho e&nbsp;família.</p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="conteudo" style="background:var(--areia)"><div class="wrap">
+  <div class="head">
+    <div><div class="kick">O que eu produzo</div><h2>Pilares de <em>conteúdo</em></h2></div>
+    <p>Beleza é o centro do meu trabalho. Os demais pilares criam a identificação que transforma seguidoras em uma comunidade&nbsp;fiel.</p>
+  </div>
+  <div class="pil">
+    <div class="pc foco"><div class="n">01<span class="tg">Foco</span></div><h3>Beauty e cabelos</h3><p>Cuidados reais para crespos e cacheados, com resenhas&nbsp;sinceras.</p><ul><li>Cronograma capilar</li><li>Finalização e day after</li><li>Testes e resenhas</li><li>Antes e depois</li><li>Rotina de lavagem</li></ul></div>
+    <div class="pc foco"><div class="n">02<span class="tg">Foco</span></div><h3>Transição capilar</h3><p>A jornada de quem deixa a química e assume o cabelo&nbsp;natural.</p><ul><li>Fases da transição</li><li>Cortes e big chop</li><li>Produtos para cada fase</li><li>Medos e conquistas</li><li>Cuidados no dia a dia</li></ul></div>
+    <div class="pc"><div class="n">03</div><h3>Autoestima e aceitação</h3><p>Conversas sobre corpo, cabelo e traumas que precisam de&nbsp;cura.</p><ul><li>Aceitação do crespo</li><li>Relação com o corpo</li><li>Superação</li><li>Saúde emocional</li><li>Amor próprio</li></ul></div>
+    <div class="pc"><div class="n">04</div><h3>Rotina e família</h3><p>O dia a dia de uma madrasta e esposa, com humor e&nbsp;verdade.</p><ul><li>Rotina de casa</li><li>Vida de madrasta</li><li>Casamento real</li><li>Organização do dia</li><li>Momentos a dois</li></ul></div>
+    <div class="pc"><div class="n">05</div><h3>Enfermagem sem filtro</h3><p>Bastidores da profissão com a credibilidade de quem cuida&nbsp;sempre.</p><ul><li>Rotina de plantão</li><li>Autocuidado no trabalho</li><li>Estudos para concurso</li><li>Humor da profissão</li><li>Saúde e bem estar</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band" id="trabalhos"><div class="wrap">
+  <div class="head">
+    <div><div class="kick">Portfólio</div><h2>Moda <em>real</em></h2><p style="margin-top:14px">Looks em loja, com produção cuidadosa e a naturalidade de quem veste a peça de&nbsp;verdade.</p></div>
+    <div class="galnav"><button type="button" id="prev" aria-label="Foto anterior">‹</button><button type="button" id="next" aria-label="Próxima foto">›</button></div>
+  </div>
+  <div class="gal" id="gal"></div>
+
+  <div class="parc"><div><div class="kick">Marca que já confiou no meu trabalho</div><b>Natural dos Cachos</b></div><a class="btn btn-l" href="#contato">Quero ser a próxima</a></div>
+
+  <div class="marca">
+    <div class="box"><h3>Reels</h3><p>Resenhas, antes e depois, provador e finalização, com alto&nbsp;alcance.</p></div>
+    <div class="box"><h3>Stories</h3><p>Uso real do produto, com link, cupom e indicação&nbsp;direta.</p></div>
+    <div class="box"><h3>Posts e carrosséis</h3><p>Conteúdo educativo e fotos que permanecem no&nbsp;feed.</p></div>
+    <div class="box"><h3>Campanhas e UGC</h3><p>Ensaios, eventos e embaixadoria de longo&nbsp;prazo.</p></div>
+  </div>
+</div></section>
+
+<section class="band dark" id="contato"><div class="wrap cont">
+  <div class="circ" aria-hidden="true"><span>Luh</span></div>
+  <div>
+    <div class="kick">Vamos criar juntas</div>
+    <h2>Conexões que <em>vendem</em></h2>
+    <div class="rule"></div>
+    <p>Mais do que uma publicação, entrego confiança. Vamos construir uma parceria que faça a sua marca ser lembrada e&nbsp;escolhida.</p>
+    <div class="cl">
+      <a href="https://instagram.com/luhzwang" target="_blank" rel="noopener"><div class="k">Instagram</div><div class="v">@luhzwang</div></a>
+      <a href="https://wa.me/5521989606391" target="_blank" rel="noopener"><div class="k">WhatsApp</div><div class="v">(21) 98960 6391</div></a>
+    </div>
+    <div class="ass">Com carinho, Luh</div>
+  </div>
+</div></section>
+
+<footer>© 2026 Luiza Peres Zwang · Mídia kit</footer>
+
+<dialog id="lb" aria-label="Foto ampliada"><button class="fechar" type="button" id="fechar" aria-label="Fechar">×</button><img id="lbimg" alt=""></dialog>
+
+<script>
+{
+const fotos=[
+ ['branco-listrado-2','Conjunto branco listrado'],['listrado-azul-1','Conjunto azul risca de giz'],['macacao-azul','Macacão azul'],
+ ['laranja-tomara','Macacão terracota'],['vestido-verde','Vestido estampado verde'],['listrado-azul-2','Conjunto azul, detalhe'],
+ ['loja-estampa','Camisa estampada na loja'],['branco-listrado-1','Conjunto branco, perfil'],['laranja-costas','Look terracota, costas'],['listrado-azul-3','Conjunto azul, pose']
+];
+const gal=document.getElementById('gal');
+gal.innerHTML=fotos.map((f,i)=>`<button type="button" data-i="${i}" aria-label="Ampliar foto ${i+1}: ${f[1]}"><img src="img/${f[0]}.jpg" alt="${f[1]}" loading="lazy"><span class="num">${String(i+1).padStart(2,'0')}</span></button>`).join('');
+const passo=()=>(gal.firstElementChild?.getBoundingClientRect().width||300)+16;
+document.getElementById('prev').onclick=()=>gal.scrollBy({left:-passo(),behavior:'smooth'});
+document.getElementById('next').onclick=()=>gal.scrollBy({left:passo(),behavior:'smooth'});
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')gal.scrollBy({left:passo()});if(e.key==='ArrowLeft')gal.scrollBy({left:-passo()});});
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
+gal.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=fotos[+b.dataset.i];lbimg.src=`img/${f[0]}.jpg`;lbimg.alt=f[1];try{lb.showModal()}catch(_){lb.setAttribute('open','')}});
+document.getElementById('fechar').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body>
+</html>
